@@ -1,1 +1,14 @@
-# Utvecklingsdagbok
+# 20/04/18
+## Vad har du gjort?
+Jag har idag gjort klart min planering i form av skisser, idéer och grids. Har också börjat lite lätt på koden.
+
+## Vad har gått bra?
+Med tanke på att jag började lektionen med bara en liten lös idé i huvudet tycker jag ändå att jag lyckades komma långt. Är också nöjd över hur den ser ut då det känns som jag har gjort den mindre krånglig än förra projektet.
+
+## Vad gick mindre bra?
+Jag kan tycka att jag arbetade lite långsamt men detta tenderar att vara vanligt när jag ska komma på hur något ska se ut. Utöver detta gick allt som planerat.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag börja med html/css och tanken är att jag ska få in alla grids som jag vill ha dem på respektive sidor.
+
+
