@@ -1,3 +1,16 @@
+# 27/04/18
+## Vad har du gjort
+Jag har försökt göra klart första sidan på min hemsida
+
+## Vad har gått bra?
+Det mesta fick knappen att funka som jag ville
+
+## Vad gick dåligt?
+Jag har försökt få opacity att funka men lyckas inte
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta arbeta, göra klart knappen och börja på de andra sidorna.
+
 # 20/04/18
 ## Vad har du gjort?
 Jag har idag gjort klart min planering i form av skisser, idéer och grids. Har också börjat lite lätt på koden.
