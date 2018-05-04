@@ -1,3 +1,16 @@
+# 04/05/18
+## Vad har du gjort
+Jag har suttit med knappen i princip hela lektionen med dåliga resultat
+
+## Vad har gått bra
+Jag skrev om allt så att det var lättare att positionera.
+
+## Vad har gått dåligt
+Lyckades fortfarande inte med knappen och den tog upp all tid :(
+
+## Vad ska du göra nästa gång
+Fortsätta arbeta :/
+
 # 27/04/18
 ## Vad har du gjort
 Jag har försökt göra klart första sidan på min hemsida
