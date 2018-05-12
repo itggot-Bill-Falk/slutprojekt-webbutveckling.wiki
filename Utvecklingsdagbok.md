@@ -1,3 +1,16 @@
+#12/05/18 snabbuppdatering
+## Vad har d gjort? 
+Jag har börjat med att försöka komma ikapp i arbetet, har därför arbetat lite på headern samt skapat en ordentlig struktur i programmet
+
+## Vad har gått bra?
+Efter att ha suttit fast ett bra tag har jag äntligen kommit igång och känner nu att jag har en plan.
+
+## Vad har gått dåligt?
+satt fast i början och inget funkade som det skulle, lyckades dock kommer ur det genom att skriva om koden
+
+## Vad ska du göra nästa gång?
+Fortsätta komma ikapp i arbetet och fortsätta jobba
+
 # 04/05/18
 ## Vad har du gjort
 Jag har suttit med knappen i princip hela lektionen med dåliga resultat
