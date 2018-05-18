@@ -1,5 +1,19 @@
+#18/05/18
+## Vad har du gjort?
+Jag har under dagens lektion fått in några bilder i min mobilsida samt börjat arbeta med mediaqueries för att kunna ha en webbanpassad version av den. I denna kommer jag flytta runt en del i sidan men jag var också tvungen att ändra bildstorlekar och tog därför användning av lite java-script för att det ska hända när sidan reloadas. Jag har också så smått börjat med photoshop för att skapa min huvudbild.¨
+
+## Vad gick bra?
+För en gångs skull gick det faktiskt framåt utan att jag stötte på så stora problem. Det kändes därför bättre att arbeta idag och trots att inte allt för mycket har hänt kände jag mig ändå mer produktiv.
+
+## Vad gick dåligt?
+Allting tog som vanligt lite lägre tid än vad det borde ha gjort för att jag ska hinna med (kommer jobba hemma)
+
+## Vad ska du göra nästa gång?
+Fortsätta göra klart den webbanpassade sidan samt arbeta med photoshop.
+
+
 #12/05/18 snabbuppdatering
-## Vad har d gjort? 
+## Vad har du gjort? 
 Jag har börjat med att försöka komma ikapp i arbetet, har därför arbetat lite på headern samt skapat en ordentlig struktur i programmet
 
 ## Vad har gått bra?
