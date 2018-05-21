@@ -1,3 +1,17 @@
+# 21/05/18
+## Vad har du gjort?
+Jag har idag arbetat med photoshop och blivit klar med bilderna. Jag har också lekt lite med mediaqueries för att få större skillnad mellan den webbanpassade och mobilanpassade sidan.
+
+## Vad gick bra?
+Jag lyckades skapa en bild som jag är nöjd med. Lyckades också få den mobilanpassde sidan att visa det jag ville utan några större problem.
+
+## Vad gick dåligt
+Idag var det inget som stack ut specifikt. Var lite krångel när jag skulle få in rätt bildstorlek men detta löste sig senare
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag försöka arbeta på en slideshow som ska finnas på den webbanpassade sidan. Jag hoppas också kunna fixa min knapp så att den ser lite mer stilren ut. Eftersom jag av misstag har glömt stasis får jag lägga in det också
+
+
 # 18/05/18
 ## Vad har du gjort?
 Jag har under dagens lektion fått in några bilder i min mobilsida samt börjat arbeta med mediaqueries för att kunna ha en webbanpassad version av den. I denna kommer jag flytta runt en del i sidan men jag var också tvungen att ändra bildstorlekar och tog därför användning av lite java-script för att det ska hända när sidan reloadas. Jag har också så smått börjat med photoshop för att skapa min huvudbild.¨
