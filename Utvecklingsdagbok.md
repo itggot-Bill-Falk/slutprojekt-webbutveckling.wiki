@@ -1,3 +1,17 @@
+# 24/05/18
+## Vad har du gjort?
+Jag har gjort väldigt mycket och har dessutom glömt att fylla i så detta täcker två arbetstillfällen. Under dessa har jag implementerat en slideshow med 2 bilder, jag har skapat en hamburgarmeny, jag har arbetat in stasis i projektet och sist men inte minst har jag lagt till ytterligare en sida som innehåller en photoshopad bild. Detta gjorde för att demonstrera att stasis fungerade.
+
+## Vad har gått bra?
+Jag lyckades tillslut implementera både slideshowen samt hamburgarmenyn och jag är mycket nöjd över att jag lyckades. Hade dessutom inga problem med stasis denna gången vilket är en ny upplevelse.
+
+## Vad har gått dåligt?
+Jag strulade till det ett tag med cssn och råkade därför döpa flera divs till samma sak. Detta ledde såklart till att sidan inte funkade som den skulle men trots detta lyckades jag bygga upp den som jag ville. När jag sedan stötte på ett problem var jag därför tvungen att bygga om den.
+
+## Vad ska du göra nästa gång?
+Sista lektionen planerar jag att lägga till något på den sista sidan för att få den att se lite mer arbetad ut. Annars börjar jag bli ganska nöjd med projektet.
+
+
 # 21/05/18
 ## Vad har du gjort?
 Jag har idag arbetat med photoshop och blivit klar med bilderna. Jag har också lekt lite med mediaqueries för att få större skillnad mellan den webbanpassade och mobilanpassade sidan.
