@@ -1,6 +1,6 @@
 #25/05/18
 ## Vad har du gjort?
-Jag har lagt till en till ytterligare några bilder samt lagt till en animation till min hamburgarmeny. 
+Jag har lagt till ytterligare några bilder samt lagt till en animation till min hamburgarmeny. 
 
 ## Vad har gått bra?
 Jag lyckades få in animationerna som det var tänkt.
