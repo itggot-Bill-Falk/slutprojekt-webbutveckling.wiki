@@ -1,3 +1,16 @@
+#25/05/18
+## Vad har du gjort?
+Jag har lagt till en till ytterligare några bilder samt lagt till en animation till min hamburgarmeny. 
+
+## Vad har gått bra?
+Jag lyckades få in animationerna som det var tänkt.
+
+## Vad har gått dåligt?
+Jag var tvungen att ändra runt en hel del för att få animationen att lyckas vilket tog en hel del tid.
+
+## Vad ska du göra nästa gång?
+Jag tänker lägga till en ljudfil på den sista sidan för att göra den lite mer spännande. Utöver detta är projektet över.
+
 # 24/05/18
 ## Vad har du gjort?
 Jag har gjort väldigt mycket och har dessutom glömt att fylla i så detta täcker två arbetstillfällen. Under dessa har jag implementerat en slideshow med 2 bilder, jag har skapat en hamburgarmeny, jag har arbetat in stasis i projektet och sist men inte minst har jag lagt till ytterligare en sida som innehåller en photoshopad bild. Detta gjorde för att demonstrera att stasis fungerade.
