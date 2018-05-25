@@ -10,6 +10,7 @@ Jag var tvungen att ändra runt en hel del för att få animationen att lyckas v
 
 ## Vad ska du göra nästa gång?
 Jag tänker lägga till en ljudfil på den sista sidan för att göra den lite mer spännande. Utöver detta är projektet över.
+uppdatering!! lyckades med ljudfilen
 
 # 24/05/18
 ## Vad har du gjort?
